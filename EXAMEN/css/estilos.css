@@ -1,0 +1,413 @@
+/* ===== VARIABLES DE COLOR ===== */
+/* Aquí se definen los colores principales usados en toda la página */
+:root {
+    --primary: #2563eb;
+    --dark: #1e293b;
+    --light: #f8fafc;
+    --accent: #f59e0b;
+}
+
+/* ===== ESTILOS GENERALES ===== */
+/* Configuración básica del cuerpo de la página */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--light);  /* Fondo claro de toda la página */
+    color: var(--dark);              /* Color de texto principal */
+    line-height: 1.6;
+}
+
+/* Contenedor principal que centra el contenido */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* menu jskahnfijsahnfu */
+/* Estilos menú superior */
+.main-navbar {
+    background: var(--dark);
+    padding: 15px 0;
+    position: sticky;                /* Se queda pegado arriba al hacer scroll */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.main-navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: var(--accent);  /* Logo en color naranja */
+}
+
+.navbar-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-menu a {
+    color: white;                   /* Enlaces del menú en blanco */
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.navbar-menu a:hover {
+    color: var(--accent);
+}
+
+/* Submenú Software */
+.dropdown {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;                     /* Aparece debajo del enlace */
+    left: 0;
+    background: var(--dark);
+    min-width: 200px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 1001;
+    border-radius: 5px;
+}
+
+.submenu li {
+    list-style: none;
+    margin: 0;
+}
+
+.submenu-item {
+    width: 100%;
+    background: none;
+    border: none;
+    color: var(--primary);          /* Color azul para los botones */
+    padding: 12px 20px;
+    text-align: left;
+    cursor: pointer;
+    font-weight: bold;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s;
+}
+
+.submenu-item:hover, .submenu-item.active {
+    background: var(--primary);
+    color: white;
+}
+
+.submenu-item:last-child {
+    border-bottom: none;
+}
+
+/* coso que se mueve */
+.marquee-container {
+    background: var(--accent);
+    padding: 8px 0;
+    overflow: hidden;
+}
+
+.marquee {
+    display: flex;
+    animation: scroll 20s linear infinite;  /*  desplazamiento */
+    white-space: nowrap;
+}
+
+.marquee span {
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding-right: 50px;           /* Espacio entre nombres */
+}
+
+@keyframes scroll {
+    0% { transform: translateX(100%); }   /* Empieza desde la derecha */
+    100% { transform: translateX(-100%); } /* Termina a la izquierda */
+}
+
+/* Carrusel de Noticias */
+.carousel {
+    background: var(--primary);     /* Fondo azul */
+    padding: 50px 0;
+    color: white;
+}
+
+.carousel-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    min-height: 200px;
+}
+
+.carousel-slide {
+    display: none;
+    text-align: center;
+}
+
+.carousel-slide.active {
+    display: block;
+}
+
+.slide-content h2 {
+    font-size: 2rem;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.slide-content p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+/* Botones del Carrusel */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    color: var(--primary);
+    border: none;
+    font-size: 30px;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.carousel-btn:hover {
+    background: var(--accent);      /* Cambia a naranja al pasar mouse */
+    color: white;
+}
+
+.carousel-btn.prev {
+    left: 10px;                    /* Botón anterior a la izquierda */
+}
+
+.carousel-btn.next {
+    right: 10px;                   /* Botón siguiente a la derecha */
+}
+
+/* ===== INDICADORES DEL CARRUSEL ===== */
+/* Puntos que muestran qué slide está activo */
+.carousel-dots {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    margin: 0 8px;
+    background-color: white;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    opacity: 0.6;                  /* Semi-transparente por defecto */
+}
+
+.dot.active {
+    background-color: var(--accent);
+    opacity: 1;
+}
+
+.dot:hover {
+    opacity: 1;
+}
+
+/* encabezado con titulo */
+.main-header {
+    background: var(--dark);       /* Fondo oscuro */
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.main-header h1 {
+    margin: 10px 0;
+    font-size: 2rem;
+}
+
+.main-header p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.main-header h1 span { color: var(--primary); }
+
+/* cards noticias  a la madre */
+.news-grid {
+    display: grid;
+    gap: 25px;
+    padding: 40px 0;
+    /* 1 columna por defecto (móvil) */
+    grid-template-columns: 1fr;
+}
+
+/* Tablets: 2 columnas */
+@media (min-width: 600px) {
+    .news-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Desktop: 2 columnas */
+@media (min-width: 900px) {
+    .news-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Tarjetas de Noticia */
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;              /* Ajusta la imagen sin deformarla */
+    background-color: #ddd;        /* Color de fondo si no carga la imagen */
+}
+
+.card-content {
+    padding: 20px;                 /* Espacio interno de la tarjeta */
+}
+
+.card-type {
+    font-size: 11px;
+    text-transform: uppercase;
+    background: var(--primary);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.card-content h3 { 
+    margin: 10px 0;
+    font-size: 1.2rem;
+    color: var(--dark);
+}
+
+.card-content p {
+    margin: 10px 0;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.btn-read-more {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn-read-more:hover {
+    background: var(--accent);
+}
+/* Botón sorpresa */
+.btn-highlight {
+    background: var(--accent);     /* Fondo naranja llamativo */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-highlight:hover {
+    background: #f59e0b;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Acordeón */
+.accordion-section {
+    padding: 40px 0;
+    background: var(--light);
+}
+
+.accordion-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--dark);
+    font-size: 1.8rem;
+}
+
+.accordion-item {
+    margin-bottom: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.accordion-header {
+    background: var(--primary);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 15px 20px;
+    text-align: left;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordion-header:hover {
+    background: #1d4ed8;
+}
+
+.accordion-icon {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.accordion-content {
+    background: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;  /* Animación suave */
+    padding: 0 20px;
+}
+
+.accordion-content p {
+    margin: 20px 0;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* pie de pagina hehe pie */
+.main-footer {
+    text-align: center;
+    padding: 30px;
+    background: var(--dark);       /* Fondo oscuro como el navbar */
+    color: white;
+    margin-top: 40px;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Ubuntu - TEUNTO</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+        <!-- Navbar shared from main -->
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="container-lg">
+                <a class="navbar-brand" href="../index.html">TEUNTO</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="../paginas/inicio.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../paginas/libre.html">Libre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../paginas/sistemas.html">Sistema</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../paginas/contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container-lg my-4" style="background: linear-gradient(to bottom, #f8f9ff 0%, #f0e7ff 100%); min-height: 70vh; padding: 3rem 2rem;">
+                <section class="page-card">
+            <h1>Linux Ubuntu</h1>
+            <p>Sistema operativo de código abierto basado en Linux, conocido por su estabilidad y comunidad activa.</p>
+            <h3>Características principales:</h3>
+            <ul>
+                <li>Completamente gratuito y de código abierto</li>
+                <li>Actualizaciones regulares y soporte a largo plazo</li>
+                <li>Gran repositorio de software</li>
+                <li>Interfaz intuitiva y fácil de usar</li>
+                <li>Excelente para desarrollo y servidores</li>
+            </ul>
+            <p>Ubuntu es una de las distribuciones Linux más populares, perfecta para principiantes y profesionales.</p>
+                        <a class="btn btn-secondary" href="../index.html">← Volver al inicio</a>
+                </section>
+
+                <!-- Bootstrap Accordion (componente 1) -->
+                <section class="my-4">
+                    <div class="accordion" id="infoAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                    Requisitos de Ubuntu
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#infoAccordion">
+                                <div class="accordion-body">Recomendado 4GB RAM, 25GB disco, CPU moderno.</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bootstrap Modal (componente 2) -->
+                <section class="my-4">
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#ubuntuModal">Más sobre Ubuntu</button>
+                    <div class="modal fade" id="ubuntuModal" tabindex="-1" aria-labelledby="ubuntuModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="ubuntuModalLabel">Ubuntu en TEUNTO</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                                </div>
+                                <div class="modal-body">Instalación, uso en servidores y recursos recomendados.</div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-white text-center py-4" style="border-top: 4px solid #667eea;">
+            <div class="container-lg">
+                <p class="mb-0">HECHO POR VLADIMIR ROLAND MAMANI ESPINOZA - 2026 - CONTACTO 123456789</p>
+            </div>
+        </footer>
+
+        <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

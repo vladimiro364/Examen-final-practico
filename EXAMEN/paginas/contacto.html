@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - TEUNTO</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);">
+            <div class="container-lg">
+                <a class="navbar-brand" href="../index.html">TEUNTO</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="inicio.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="libre.html">Libre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sistemas.html">Sistema</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container-lg my-4" style="background: linear-gradient(to bottom, #ffe6e6 0%, #f0e6ff 100%); min-height: 70vh; padding: 3rem 2rem;">
+                <section class="page-card">
+            <h1>Contacto TEUNTO</h1>
+            <p>Escribe si necesitas ayuda o quieres sugerir nuevas secciones.</p>
+            <p>Email: contacto@teunto.edu</p>
+            <p>Teléfono: +34 600 123 456</p>
+                        <a class="btn btn-secondary" href="../index.html">← Volver al inicio</a>
+                </section>
+
+                <!-- Formulario validado (componente 1) -->
+                <section class="my-4">
+                    <form id="contactForm" novalidate>
+                        <div class="mb-3"><label class="form-label">Nombre</label><input type="text" class="form-control" required></div>
+                        <div class="mb-3"><label class="form-label">Email</label><input type="email" class="form-control" required></div>
+                        <div class="mb-3"><label class="form-label">Mensaje</label><textarea class="form-control" rows="3" required></textarea></div>
+                        <button class="btn btn-primary" type="submit">Enviar</button>
+                    </form>
+                </section>
+
+                <!-- Modal de confirmación (componente 2) -->
+                <div class="modal fade" id="contactOkModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Gracias</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div><div class="modal-body">Hemos recibido tu mensaje.</div><div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div></div></div></div>
+        </main>
+
+        <footer class="bg-dark text-white text-center py-4" style="border-top: 4px solid #ee5a6f;"><div class="container-lg"><p class="mb-0">HECHO POR VLADIMIR ROLAND MAMANI ESPINOZA - 2026</p></div></footer>
+
+        <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script>
+            // Simple form validation to show modal
+            document.getElementById('contactForm').addEventListener('submit', function(e){
+                e.preventDefault();
+                if(this.checkValidity()){
+                    var modal = new bootstrap.Modal(document.getElementById('contactOkModal'));
+                    modal.show();
+                    this.reset();
+                } else this.classList.add('was-validated');
+            });
+        </script>
+</body>
+</html>

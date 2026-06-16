@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otros - TEUNTO</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+            <div class="container-lg">
+                <a class="navbar-brand" href="../index.html">TEUNTO</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="inicio.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="libre.html">Libre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sistemas.html">Sistema</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container-lg my-4" style="background: linear-gradient(to bottom, #e6fff9 0%, #f0ffe6 100%); min-height: 70vh; padding: 3rem 2rem;">
+                <section class="page-card">
+            <h1>Otras Categorías</h1>
+            <p>Software que no encaja exactamente en las otras categorías principales.</p>
+            <p>Puede incluir herramientas especiales y opciones variadas.</p>
+            <a class="btn btn-secondary" href="../index.html">← Volver al inicio</a>
+        </section>
+
+        <!-- Accordion (componente 1) -->
+        <section class="my-4"><div class="accordion" id="otherAcc"><div class="accordion-item"><h2 class="accordion-header" id="othHead"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#othCol" aria-expanded="false">Ejemplos</button></h2><div id="othCol" class="accordion-collapse collapse" aria-labelledby="othHead" data-bs-parent="#otherAcc"><div class="accordion-body">Herramientas varias y especiales.</div></div></div></div></section>
+
+        <!-- Modal (componente 2) -->
+        <section class="my-4"><button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#othModal">Info</button><div class="modal fade" id="othModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Otras</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div><div class="modal-body">Descripción ampliada de categorías varias.</div><div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div></div></div></div></section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4" style="border-top: 4px solid #38ef7d;"><div class="container-lg"><p class="mb-0">HECHO POR VLADIMIR ROLAND MAMANI ESPINOZA - 2026</p></div></footer>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

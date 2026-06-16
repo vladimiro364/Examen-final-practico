@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSoft - Revista Digital</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="main-navbar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="container">
+            <div class="navbar-brand">TEUNTO</div>
+            <ul class="navbar-menu">
+                <li><a href="paginas/inicio.html">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="#" onclick="toggleSoftwareMenu(event)">Software ▼</a>
+                    <ul class="submenu">
+                        <li><a class="submenu-item active" href="paginas/otros.html">Otros</a></li>
+                        <li><a class="submenu-item" href="paginas/sistemas.html">Sistema</a></li>
+                        <li><a class="submenu-item" href="paginas/aplicaciones.html">Aplicación</a></li>
+                        <li><a class="submenu-item" href="paginas/libre.html">Libre</a></li>
+                        <li><a class="submenu-item" href="paginas/educativo.html">Educativo</a></li>
+                        <li><a class="submenu-item" href="paginas/propietario.html">Propietario</a></li>
+                    </ul>
+                </li>
+                <li><a href="paginas/categoria.html">Categorías</a></li>
+                <li><a href="paginas/noticias.html">Noticias</a></li>
+                <li><a href="paginas/contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- cosos que se mueve -->
+    <div class="marquee-container" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+        <div class="marquee">
+            <span>Última noticia: Nuevo software educativo revolucionario • </span>
+            <span>Actualización importante en software libre disponible • </span>
+            <span>Python 3.12 mejora rendimiento significativamente • </span>
+            <span>Nueva versión de Visual Studio Code con IA integrada • </span>
+            <span>Linux Ubuntu 24.04 LTS ya disponible para descarga • </span>
+        </div>
+    </div>
+
+    <header class="main-header" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white;">
+        <div class="container-lg">
+        <h1>TEUNTO </h1>
+        <p>Tecnologia Universitaria para todos</p>
+        <p>Tu lugar para conocer las mas recientes noticias sobre tecnología enfocada en software</p>
+
+        </div>
+    </header>
+    <!-- Carrusel de Noticias Destacadas -->
+    <section class="carousel" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%); padding: 2rem;">
+        <div class="carousel-container">
+            <div class="carousel-slide active">
+                <div class="slide-content">
+                    <h2>Toda la revolucion de AMD y como la RAM subio un chingo</h2>
+                    <p>AMD ocupo parte de su estock para la IA y esi la gran mayoria de empresas dieron su ram a la IA.</p>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <h2>JAVA o PYTHON</h2>
+                    <p>Un encendido debate sobre si es mejor java o python.</p>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <h2>La revolución de los programas infatiles para programar</h2>
+                    <p>Los niños aprenden sobre el correcto uso de la computadora.</p>
+                </div>
+            </div>
+            
+            <!-- Controles -->
+            <button class="carousel-btn prev" onclick="moverCarrusel(-1)">❮</button>
+            <button class="carousel-btn next" onclick="moverCarrusel(1)">❯</button>
+            
+            <!-- Indicadores -->
+            <div class="carousel-dots">
+                <span class="dot active" onclick="irAlSlide(0)"></span>
+                <span class="dot" onclick="irAlSlide(1)"></span>
+                <span class="dot" onclick="irAlSlide(2)"></span>
+            </div>
+        </div>
+    </section>
+
+    <main class="container-lg">
+        <section class="news-grid" id="grid-noticias" style="background: rgba(255,255,255, 0.1); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+            <div class="card">
+                <img src="img/images.jpg" alt="Sistema Operativo" class="card-img">
+                <div class="card-content">
+                    <span class="card-type">Sistema</span>
+                    <h3>sistemas operativos infantiles</h3>
+                    <p>El sistema operativo que ayudara a los niños a aprender sobre la tecnología.</p>
+                    <a class="btn-read-more" href="paginas/sistemas.html">Leer más</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/win.jpg" alt="Aplicación" class="card-img">
+                <div class="card-content">
+                    <span class="card-type">propietario</span>
+                    <h3>windows</h3>
+                    <p>Windows un sistema operativo popular para el desarrollo de software pero muy restrigido y mediocre?.</p>
+                    <a class="btn-read-more" href="paginas/aplicaciones.html">Leer más</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/linux%20XDD.webp" alt="Software Libre" class="card-img">
+                <div class="card-content">
+                    <span class="card-type">linux</span>
+                    <h3>Linux Ubuntu</h3>
+                    <p>Sistema operativo de código abierto basado en Linux, estable y con gran comunidad de usuarios. un gordo ja</p>
+                    <a class="btn-read-more" href="paginas/libre.html">Leer más</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/rapi.jpg" alt="Software Educativo" class="card-img">
+                <div class="card-content">
+                    <span class="card-type">Educativo</span>
+                    <h3>sistema de rapi</h3>
+                    <p>Rapi un sistema nuevo y hecho para mejorar las entregas a domicilio.</p>
+                    <a class="btn-read-more" href="paginas/educativo.html">Leer más</a>
+                </div>
+            </div>
+        </section>
+        
+        <div style="text-align: center; margin-top: 40px; margin-bottom: 40px;">
+            <button class="btn-highlight">Ver Más Noticias</button>
+        </div>
+    </main>
+
+    <!-- Acordeón de Clasificación de Software -->
+    <section class="accordion-section" style="background: linear-gradient(to bottom, #e6f7ff 0%, #f0e6ff 100%); padding: 3rem 2rem;">
+        <div class="container-lg">
+            <h2>Clasificación de Software</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        Software de Sistema
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Software que controla y coordina los componentes del hardware de la computadora. Incluye sistemas operativos como Windows, macOS y Linux.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        Software de Aplicación
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Programas diseñados para realizar tareas específicas para el usuario. Ejemplos: navegadores web, procesadores de texto, juegos y aplicaciones móviles.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        Software de Programación
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Herramientas utilizadas por programadores para crear software. Incluye lenguajes de programación, IDEs, compiladores y frameworks de desarrollo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer" style="background: linear-gradient(135deg, #2c3e50 0%, #1a252f 100%); color: white; padding: 2rem; border-top: 5px solid #667eea;">
+        <p>HECHO POR VLADIMIR ROLAND MAMANI ESPINOZA - 2026- CONTACTO 123456789 - vladimir.mamani@UMSA.edu.bo - LICE APRUEBEME  NO SEA MALITA</p>
+    </footer>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/carrusel.js"></script>
+    <script src="js/alerta.js"></script>
+    <script src="js/acordeon.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>
